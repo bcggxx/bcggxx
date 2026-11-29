@@ -10,7 +10,7 @@
   "title": "Top 10 Repositories by Visitors",
   "data": {
     "values": [
-      {"repository": "NonGKI_Kernel_Build_2nd", "views": 1705}, {"repository": "android_kernel_xiaomi_n0_pipa", "views": 1690}
+      {"repository": "NonGKI_Kernel_Build_2nd", "views": 1712}, {"repository": "android_kernel_xiaomi_n0_pipa", "views": 1691}
     ]
   },
   "mark": {
@@ -33,7 +33,7 @@
   "title": "Top 10 Repositories by Git Clones",
   "data": {
     "values": [
-      {"repository": "android_kernel_xiaomi_n0_pipa", "clones": 3227}, {"repository": "NonGKI_Kernel_Build_2nd", "clones": 2404}
+      {"repository": "android_kernel_xiaomi_n0_pipa", "clones": 3227}, {"repository": "NonGKI_Kernel_Build_2nd", "clones": 2406}
     ]
   },
   "mark": {
@@ -239,6 +239,7 @@
       {"date": "2026-11-25", "type": "Total Views", "value": 0},
       {"date": "2026-11-26", "type": "Total Views", "value": 0},
       {"date": "2026-11-27", "type": "Total Views", "value": 1},
+      {"date": "2026-11-28", "type": "Total Views", "value": 1},
       {"date": "2026-06-06", "type": "Unique Views", "value": 0},
       {"date": "2026-06-07", "type": "Unique Views", "value": 0},
       {"date": "2026-06-08", "type": "Unique Views", "value": 0},
@@ -413,7 +414,8 @@
       {"date": "2026-11-24", "type": "Unique Views", "value": 0},
       {"date": "2026-11-25", "type": "Unique Views", "value": 0},
       {"date": "2026-11-26", "type": "Unique Views", "value": 0},
-      {"date": "2026-11-27", "type": "Unique Views", "value": 1}
+      {"date": "2026-11-27", "type": "Unique Views", "value": 1},
+      {"date": "2026-11-28", "type": "Unique Views", "value": 1}
     ]
   },
   "mark": "line",
@@ -630,6 +632,7 @@
       {"date": "2026-11-25", "type": "Total Clones", "value": 11},
       {"date": "2026-11-26", "type": "Total Clones", "value": 3},
       {"date": "2026-11-27", "type": "Total Clones", "value": 0},
+      {"date": "2026-11-28", "type": "Total Clones", "value": 0},
       {"date": "2026-06-06", "type": "Unique Clones", "value": 1},
       {"date": "2026-06-07", "type": "Unique Clones", "value": 6},
       {"date": "2026-06-08", "type": "Unique Clones", "value": 3},
@@ -804,7 +807,8 @@
       {"date": "2026-11-24", "type": "Unique Clones", "value": 0},
       {"date": "2026-11-25", "type": "Unique Clones", "value": 8},
       {"date": "2026-11-26", "type": "Unique Clones", "value": 1},
-      {"date": "2026-11-27", "type": "Unique Clones", "value": 0}
+      {"date": "2026-11-27", "type": "Unique Clones", "value": 0},
+      {"date": "2026-11-28", "type": "Unique Clones", "value": 0}
     ]
   },
   "mark": "line",
@@ -1037,6 +1041,7 @@
       {"date": "2026-11-25", "type": "Total Views", "value": 0},
       {"date": "2026-11-26", "type": "Total Views", "value": 0},
       {"date": "2026-11-27", "type": "Total Views", "value": 0},
+      {"date": "2026-11-28", "type": "Total Views", "value": 7},
       {"date": "2026-06-01", "type": "Unique Views", "value": 0},
       {"date": "2026-06-02", "type": "Unique Views", "value": 0},
       {"date": "2026-06-03", "type": "Unique Views", "value": 0},
@@ -1216,7 +1221,8 @@
       {"date": "2026-11-24", "type": "Unique Views", "value": 0},
       {"date": "2026-11-25", "type": "Unique Views", "value": 0},
       {"date": "2026-11-26", "type": "Unique Views", "value": 0},
-      {"date": "2026-11-27", "type": "Unique Views", "value": 0}
+      {"date": "2026-11-27", "type": "Unique Views", "value": 0},
+      {"date": "2026-11-28", "type": "Unique Views", "value": 3}
     ]
   },
   "mark": "line",
@@ -1438,6 +1444,7 @@
       {"date": "2026-11-25", "type": "Total Clones", "value": 9},
       {"date": "2026-11-26", "type": "Total Clones", "value": 1},
       {"date": "2026-11-27", "type": "Total Clones", "value": 0},
+      {"date": "2026-11-28", "type": "Total Clones", "value": 2},
       {"date": "2026-06-01", "type": "Unique Clones", "value": 0},
       {"date": "2026-06-02", "type": "Unique Clones", "value": 0},
       {"date": "2026-06-03", "type": "Unique Clones", "value": 0},
@@ -1617,7 +1624,8 @@
       {"date": "2026-11-24", "type": "Unique Clones", "value": 0},
       {"date": "2026-11-25", "type": "Unique Clones", "value": 7},
       {"date": "2026-11-26", "type": "Unique Clones", "value": 1},
-      {"date": "2026-11-27", "type": "Unique Clones", "value": 0}
+      {"date": "2026-11-27", "type": "Unique Clones", "value": 0},
+      {"date": "2026-11-28", "type": "Unique Clones", "value": 2}
     ]
   },
   "mark": "line",
@@ -1653,6 +1661,6 @@
 
 | Referral Source | Views | Unique Visitors |
 |-|-|-|
-| github.com | 13 | 6 |
+| github.com | 15 | 8 |
 | Bing | 2 | 1 |
 
